@@ -9,6 +9,54 @@
   "category": "Science & Trials"
  },
  {
+  "id": "d8c0694c1740",
+  "title": "FDA Clears Automated CT Contouring Software for Radiation Therapy Planning",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdU5LekdiYlNzOHdrVkVCZjJNREgxV1h6X2w2Tm0zRGNaQ0R1Ni1kSS0xQmlvNzhwNU9NdGRoSk9NRGNsSWRzeDUyT19uemxOTTlLdngyZGZ4Y1BWcTlnR3U5dUwtenF6bDh0SXJqZ3cwWjhEdVlGX0J1cE1mckpVR1ViMFlCVVU0Q2doMHNvbENWZ0ttUjVYUjUxZ2ZTUHVxYmxvag?oc=5",
+  "source": "Diagnostic Imaging",
+  "date": "2026-11-28T14:31:29+00:00",
+  "summary": "",
+  "category": "Regulatory",
+  "region": "US",
+  "tier": 2,
+  "kind": "news"
+ },
+ {
+  "id": "df6765506f90",
+  "title": "Mobile cancer screening unit to serve northern Ontario communities",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNjdXMVNJYkg5Nkc5V0FUZE1NRDdQZHVoSF9VcGhITFVqQzNPUV9BZzlSeW5uWkdjMjJ0bVpjMkRyTjVPNS13Z3hLMFlYRkpxbUJCa3JIakswWHptZDBOeFdZMWxCMFpkUV9zM0taQ285al81M2Y1a1IyYzJJdm80RHhVX3Vvd3FKRGdzZEl5ellDaUJJVkNVRW5WMXphc19RUnY0VzgyU1RKQ080eFNnRzNiazN5Zw?oc=5",
+  "source": "CTV News",
+  "date": "2026-11-28T01:50:00+00:00",
+  "summary": "",
+  "category": "Industry",
+  "region": "Canada",
+  "tier": 1,
+  "kind": "news"
+ },
+ {
+  "id": "18a654259dcd",
+  "title": "Pro Medicus stock gets FDA clearance for mammography AI",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMmtNZThOT1Y0STVWZG5fSWZDMXA0MG0yd2VHN0c5bHpMRHo2QXFISGk0SWtXVmdNR3N3aXlwN0VSYTJ6NDgyLXFZRU4za3pZZnVsS3JmMk5jQzJRdzdUVkNESjJOSkhNelNuYlhPcDZGa2IyWHAzQWdBVU54NFByc0toVkk5REJkTVZuTWZyb01zaUNSQUJEb2pVQno5MVpFakJrLUp6cXVET0xwRUc0WVltTTlfcnJMdWc?oc=5",
+  "source": "ad-hoc-news.de",
+  "date": "2026-11-27T19:44:10+00:00",
+  "summary": "",
+  "category": "Regulatory",
+  "region": "Europe",
+  "tier": 1,
+  "kind": "news"
+ },
+ {
+  "id": "7af0a457816f",
+  "title": "Field Deployable and Rapid Sequencing Genomics Technologies",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY0pEc3BJaDFuNWc5dU0tZS1QUGd2blEwXzVGSHdEdXNZZkN3ajQ5Q0JvUHZLMDVDVEFsYlVtbGJmNEtDOWx4UzVzOW9lMGxJd21yZWRWWTg3X1ZVV3Fnc0lNb3Uyb2FtZlhyR2pNeXBYa2ZGUDNwOUllNHVMaUZ0RFhPU1FJS25KRTdMc2RwaE9DbVlLNDZqTUhjMzRVaEF5SkR1WnQtZWR5ZWlta25fYngyWEYxRU5HcGRVYlpSQ1U?oc=5",
+  "source": "ISED Canada",
+  "date": "2026-11-27T18:25:03+00:00",
+  "summary": "",
+  "category": "Industry",
+  "region": "Canada",
+  "tier": 3,
+  "kind": "regulator"
+ },
+ {
   "id": "ab69dbabe312",
   "title": "Schr\u00f6dinger signs \u20ac22M biologics collab with sequencing automation outfit Enpicom",
   "link": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
@@ -247,6 +295,42 @@
   "region": "US",
   "tier": 3,
   "kind": "registry"
+ },
+ {
+  "id": "9eb467afc8fa",
+  "title": "A novel diagnostic model for benign and malignant pleural effusion based on self-supervised pre-trained transformer and multidimensional biomarkers: A multicenter prospective study.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43103564/",
+  "source": "Clinica chimica acta; international journal of clinical chemistry",
+  "date": "2026-11-27T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "32acd61d3608",
+  "title": "Integration of SHOX2/CDO1/RASSF1A methylation with serum tumor markers improves early detection and benign-malignant discrimination of pulmonary nodules.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43103563/",
+  "source": "Clinica chimica acta; international journal of clinical chemistry",
+  "date": "2026-11-27T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "11220bcac88c",
+  "title": "Mesoporous silica-supported Co-doped MnO(2) nanozyme-mediated signal amplification for lateral flow immunoassay of the AMI biomarker cTnI.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43102878/",
+  "source": "Journal of materials chemistry. B",
+  "date": "2026-11-27T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
  },
  {
   "id": "abe48240c6fc",
@@ -493,6 +577,18 @@
   "title": "Envudeucitinib in moderate-to-severe plaque psoriasis (ONWARD1 and ONWARD2): results from two replicate, multicentre, double-blinded, placebo-controlled and active comparator-controlled, phase 3 randomised controlled trials.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43098154/",
   "source": "Lancet (London, England)",
+  "date": "2026-11-26T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "184c969fdc75",
+  "title": "Anti-fouling electrochemical immunosensor enables on-site and simultaneous detection of adalimumab and infliximab directly in undiluted serum with clinical validation.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43103320/",
+  "source": "Biosensors & bioelectronics",
   "date": "2026-11-26T00:00:00+00:00",
   "summary": "",
   "category": "Science & Trials",
@@ -1380,6 +1476,18 @@
   "summary": "",
   "category": "Science & Trials",
   "region": "Global"
+ },
+ {
+  "id": "a8b9d7713563",
+  "title": "Advanced ultrathin NbVSeO(x) EGFET sensor arrays for broad-range and high-sensitivity cardiac protein detection.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43103323/",
+  "source": "Biosensors & bioelectronics",
+  "date": "2026-11-25T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
  },
  {
   "id": "6a495439b56a",
