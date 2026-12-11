@@ -9,6 +9,54 @@
   "category": "Science & Trials"
  },
  {
+  "id": "084764d1b8cc",
+  "title": "Early ctDNA Clearance With Camizestrant Linked to Delayed Quality-of-Life Deterioration in ESR1-Mutated HR+/HER2\u2013 Advanced Breast Cancer",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXBGSWlLb0JXbGdONHB0cHR4Z1R5QW8xa0ZudFFJc1l4RUYwaXFHbHBaTVUxampjWXJOb0tDOGZ3b2t5ak9GVTVXblgyZWtmeWU5bHBhVHpUaURBYzhQM2szNHVuTVVjR1NsM1BrX0tyQUVvLTNzZHQ0MVlPMFFBeVE2S2xSWk5uN1hzQVVDcjJYdmhKbVFZT0NWMGNqQ001VHBjYlM4OTdyT21wZEk1RGExUGgxbXdkaEtuQmdB?oc=5",
+  "source": "OncLive",
+  "date": "2026-12-10T22:45:36+00:00",
+  "summary": "",
+  "category": "Regulatory",
+  "region": "US",
+  "tier": 2,
+  "kind": "news"
+ },
+ {
+  "id": "3f69169f4cd8",
+  "title": "Aetna Announces Offerings to Advance Autism Care",
+  "link": "https://medcitynews.com/2026/12/aetna-announces-offerings-to-advance-autism-care/",
+  "source": "MedCity News",
+  "date": "2026-12-10T22:44:03+00:00",
+  "summary": "Aetna will expand autism care in 2027 through faster diagnoses and personalized support. The post Aetna Announces Offerings to Advance Autism Care appeared first on MedCity News .",
+  "category": "Industry",
+  "region": "US",
+  "tier": 2,
+  "kind": "news"
+ },
+ {
+  "id": "c75674002616",
+  "title": "Cambridge hospitals carry out UK first \u2018liquid biopsy\u2019 blood test to monitor heart transplant rejection",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZmdvZFhDOU9SLU5oR1lMbzI1enN6S1FuRUdwNEN4dU96ejdCV0JjcVFORkEwRUlyY0JKOXI0UTZ0OVJiYzl5MkxtdzVScEtEZGhkbE8zdjlON2NGWmFMSmxsMTNSdkRyNjBpNVFrbUJKdktiRy1pcXdvN0hQRlEtdFdVZFJ2LVRnUUZBeXhVUkdjU1lGZUc2V3F3MmpDeTNQS2htLU14T2xDNVY1QkJwN1hUX2hBX2F2bDdZRDRUWFJ3cjR3T3pSb2tDV2h6aUE?oc=5",
+  "source": "Royal Papworth Hospital",
+  "date": "2026-12-10T21:48:06+00:00",
+  "summary": "",
+  "category": "Industry",
+  "region": "Europe",
+  "tier": 1,
+  "kind": "news"
+ },
+ {
+  "id": "db66d5a522e9",
+  "title": "2026 Marked a Milestone Year for Active TB Diagnostics, Potential Sea Change in Latent TB Testing",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUdBWGNjRGhwWlkyU0ZkWjU3aHFuQlRYUzh3X1IxT2FfZi04ZTZiMkNEQ1FZUXowQWdqVmp0bzVmUm4tNnBxNlEyZTdsdElJTVVjWDNCY1NDaE43TFJXU0FHMDhFV2w4SnFaYnoxZ0pMbkpWU0c0ekhETF9nSzlPUXZydUtFcjh3ZTh2UDM1RURVZTY5cUtIN3FIYlNJUQ?oc=5",
+  "source": "GenomeWeb",
+  "date": "2026-12-10T20:53:00+00:00",
+  "summary": "",
+  "category": "Industry",
+  "region": "US",
+  "tier": 2,
+  "kind": "news"
+ },
+ {
   "id": "025140cc300b",
   "title": "Knowtex launches AI-powered clinical trials agent to auto-screen and match patients",
   "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/knowtex-launches-ai-powered-clinical-trials-agent-auto-screen-and-match",
@@ -19,6 +67,42 @@
   "region": "US",
   "tier": 2,
   "kind": "news"
+ },
+ {
+  "id": "ad86296dc08c",
+  "title": "mioXpektron: a modular Python toolkit for ToF-SIMS spectral recalibration, preprocessing and analysis.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43165481/",
+  "source": "The Analyst",
+  "date": "2026-12-10T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "1fce13e310e7",
+  "title": "Rapid central nervous system tumor classification using centrifugal microfluidics and nanopore sequencing.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43165347/",
+  "source": "Lab on a chip",
+  "date": "2026-12-10T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "8764458bc1f9",
+  "title": "Trial update: A Study of Gammagard Liquid (Immune Globulin Infusion, 10%) to Prevent Infections in Adults With Multiple Myeloma",
+  "link": "https://clinicaltrials.gov/study/NCT06980480",
+  "source": "ClinicalTrials.gov",
+  "date": "2026-12-10T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "US",
+  "tier": 2,
+  "kind": "registry"
  },
  {
   "id": "ebe151dce83e",
@@ -124,6 +208,18 @@
   "date": "2026-12-09T14:15:00+00:00",
   "summary": "",
   "category": "Funding & Deals",
+  "region": "US",
+  "tier": 1,
+  "kind": "press release"
+ },
+ {
+  "id": "6016d8a6ba2e",
+  "title": "Hepta Unveils a Novel Theoretical Framework at NeurIPS to Expand Liquid Biopsy Beyond Cancer",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaW54M3BEaTJCMFo4enhNZG5LMTN4STZTbWlCY0VpOEd3a3dHdjRndzlSSnQteDctRWRTLW4wZE5rdVhkSzltdm1zT21HMEd1bmVEV2F6Q0RfM2MtNFhHZkVlajdjU2V2Uk1yQlJ0QmJDU3dlNnlsaDZUTjNlQnRMZkZVS0RzV1FHelhvQUFpVlFXZFM0WUhGdXNoZE1tZnVsR3FwOFhPTnpZRk5iM19xelJQNGJhSlZxdlMtaXlLa255YXMxRlkwNTcxdlFGaFFjSmN4MDdBdkRqQ3FTNEJpY3NKZw?oc=5",
+  "source": "Business Wire",
+  "date": "2026-12-09T14:00:00+00:00",
+  "summary": "",
+  "category": "Industry",
   "region": "US",
   "tier": 1,
   "kind": "press release"
@@ -235,6 +331,18 @@
   "region": "US",
   "tier": 2,
   "kind": "registry"
+ },
+ {
+  "id": "4d747fa38a08",
+  "title": "Artificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43161175/",
+  "source": "The Lancet. Digital health",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
  },
  {
   "id": "76e1b9b99f3d",
@@ -489,6 +597,18 @@
   "kind": "journal"
  },
  {
+  "id": "b529af182629",
+  "title": "Development of an amperometric biosensor system for the simultaneous determination of AST and ALT activity.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43160139/",
+  "source": "Biosensors & bioelectronics",
+  "date": "2026-12-08T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
   "id": "8d3868ec138b",
   "title": "From fragmented records to the whole picture at the point of care",
   "link": "https://www.fiercehealthcare.com/sponsored/fragmented-records-whole-picture-point-care",
@@ -697,6 +817,18 @@
   "title": "Multi-omic cfDNA profiling to inform molecular classification and immunotherapy outcomes in dMMR advanced endometrial cancer.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43148560/",
   "source": "Cell reports. Medicine",
+  "date": "2026-12-07T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "0066603e4598",
+  "title": "\"Ultrasensitive electrochemical immunosensor based on antibody-functionalized screen-printed electrodes for CYFRA 21-1 detection in serum\".",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43159783/",
+  "source": "Talanta",
   "date": "2026-12-07T00:00:00+00:00",
   "summary": "",
   "category": "Science & Trials",
@@ -1057,6 +1189,18 @@
   "title": "Selective detectability of Tau species: A framework for next-generation Tau biosensors.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43148377/",
   "source": "Biosensors & bioelectronics",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "196c8ebc8ba2",
+  "title": "Construction of an internal standard-corrected AuNSs@PB@Ag-MPBA probe-based SERS biosensor for the detection of foodborne pathogens.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43159781/",
+  "source": "Talanta",
   "date": "2026-12-04T00:00:00+00:00",
   "summary": "",
   "category": "Science & Trials",
