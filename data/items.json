@@ -9,6 +9,42 @@
   "category": "Science & Trials"
  },
  {
+  "id": "54d0adc44a7b",
+  "title": "Preventative Screening Can Save a Life",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1adlFJTG5VMG9yeXBweE9zWHVWMm9oSGNEemJXbE9PZXMxSk04VmtIZ2w4ak5WbUcwdUUySFNnblo2LXZ0Qk5zLS1oVzE0dFhMTW1KcDhkaWQ4MDh1ampzcVdwaUtYZFEtc3M3QlRyejE4NmJtTFBNclpJSQ?oc=5",
+  "source": "MedCity News",
+  "date": "2026-12-20T14:50:43+00:00",
+  "summary": "",
+  "category": "Industry",
+  "region": "US",
+  "tier": 2,
+  "kind": "news"
+ },
+ {
+  "id": "afedadaf3692",
+  "title": "LBD: Biomarker development",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHFRMHZ0bXhGaXRLZmUwT0VRT3ZHUEp2ak4xTTh1LTFhQVZqa2M1c0lkQUxMbjZEUUp6OGhvZ1J6dEVMT3pSbEdBM25QMzRLWFhDMmhzRWVZUlRZZTdOOFJGaWJZVzRFNlV0WE1FcW1sa2ZvRUhJWDltaTltQUFjZklIMnJVMjBoMUNSYW8tLTU5dE5WUGdQYmZ1OEtiM0d6TkZfVzRBb2RDczBjcVE?oc=5",
+  "source": "NIH (.gov)",
+  "date": "2026-12-19T12:18:45+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "US",
+  "tier": 3,
+  "kind": "regulator"
+ },
+ {
+  "id": "2bd3a487c5c6",
+  "title": "Biomarkers: Biomarkers for preclinical/clinical drug development",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFFHTGQxNkNJYks2YmZnOVNCcmtCNnNQQjYzb3VBTjdZcFM2c3BzN1hrTzlKb1doRHl1aEI3MzZVTUg3Z0FxSDJIaklqanJjMmMtWXF1MWozekdvYklpcnE1Y1NTRmh6SlV2dkgtRlZ2ZjFBZWlXM2EtNjRyNm9HekkyTmlFZ2g1NDd0eHh1VkU0bXp4UHozQ2Vhb3dVb252T2xyNWVnb1NGc2M3eC1pQnZYeUdDWlRD?oc=5",
+  "source": "NIH (.gov)",
+  "date": "2026-12-19T12:16:22+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "US",
+  "tier": 3,
+  "kind": "regulator"
+ },
+ {
   "id": "14a7b86b1157",
   "title": "Tumor-Informed ctDNA Assay Performance in Head and Neck Cancer",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlB1ZXdOakVXNEV0UkpEZGpzUkhsVUFyS1g2cHU2Sjdkb0RwOGJYNXEyMnhTTzIzclh2ZjFxYXpDTnhrbmZCS3NGRWNjNDZfVWVLcDVxTVFidTA5SUprOUJDVU9JX3NUaGtrZHMxU0VyS3dKSXl6WFdIT2JxamhacjU0VTZWMEdYNUdkSTlGLWIyQ1VzZGc?oc=5",
@@ -43,6 +79,18 @@
   "region": "Europe",
   "tier": 1,
   "kind": "news"
+ },
+ {
+  "id": "3f964c75a394",
+  "title": "VCID Clinical Research: Determine interrelationship between VCID and AD biomarkers in humans",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWZHclFldmR2djVjeTgwNmk5Um8wa0l3ajcxd0lvSjV5d2trYmFQY1YyQW8yRDFSN3dNQ2NIN0ZDbVRWdDNDWkpHRkRUZ2UyVmFleDRpVG5hbldjelJmS0F0RktfUlU3LVU3MU5qb09mZllGczhVd1ZBdmZjelVmOTZYeDBSTkJpeTRFei1femxWUUdDNGdIV3FJWUlaZ1lub0Jnc2RlMk9lTW5LRE5QMXVveXVlZVlJ?oc=5",
+  "source": "NIH (.gov)",
+  "date": "2026-12-19T06:43:29+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "US",
+  "tier": 3,
+  "kind": "regulator"
  },
  {
   "id": "9819cf696e6b",
@@ -261,6 +309,18 @@
   "kind": "journal"
  },
  {
+  "id": "7a4a57f35c86",
+  "title": "Development and validation of high-affinity DNA aptamers for detection of New Delhi metallo-\u03b2-lactamase mediated carbapenem-resistant clinical pathogens.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43216588/",
+  "source": "Talanta",
+  "date": "2026-12-18T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
   "id": "6e2f902c4829",
   "title": "Placental growth factor (PLGF)-based testing to help diagnose suspected pre-eclampsia: a systematic review and economic evaluation",
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tenJKMUFuNXBGbmd5emRyaXQ4aTNzaFFYdHk5dUJZV2hQeERxREFLMzVCMXlBV0JaeklQU2Z5X0lyc1VCTTd2bmNOYUhqb0E4aVdOa0hvNE44ODlUejNSNGtMN19aRVdxUnI0eEwyYkp4RkNjaWhJVzdB?oc=5",
@@ -361,6 +421,30 @@
   "title": "Enzyme-free hybridization chain reaction amplified organic photoelectrochemical transistor aptasensor for ultrasensitive heparin-binding protein detection.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43211337/",
   "source": "Talanta",
+  "date": "2026-12-17T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "d5878d4ccdd7",
+  "title": "Smartphone-assisted dual-mode immunosensor based on dual-photoelectrode self-powered photoelectrochemistry and colorimetry for CEA detection.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43216589/",
+  "source": "Talanta",
+  "date": "2026-12-17T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "731c9b7ac163",
+  "title": "Microfluidic one-pot CRISPR-Cas12a detection of urinary extracellular vesicle lncRNAs for bladder cancer.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43216335/",
+  "source": "Biosensors & bioelectronics",
   "date": "2026-12-17T00:00:00+00:00",
   "summary": "",
   "category": "Science & Trials",
@@ -708,6 +792,30 @@
   "id": "ac82bf37dacf",
   "title": "Electrospuned carbon nanofibers integrated flexible conducting thread for ultraefficient diagnosis of CYFRA-21-1 in biomimetic salivary fluids.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43211335/",
+  "source": "Talanta",
+  "date": "2026-12-16T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "573ca3c4c9bb",
+  "title": "A split-type electrochemiluminescence immunoassay based on Eu(3+)-modified Ag nanoclusters and mesoporous UiO-66 electrode interface.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43216584/",
+  "source": "Talanta",
+  "date": "2026-12-16T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "414e16c6287c",
+  "title": "An automated device with an integrated smartphone app for thermally- and magnetically-assisted acceleration of aqueous two-phase system preconcentration for detection and quantification of dilute urinary analytes.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43216580/",
   "source": "Talanta",
   "date": "2026-12-16T00:00:00+00:00",
   "summary": "",
@@ -2785,6 +2893,18 @@
   "title": "Development and external validation of a serum cell-free DNA methylation and circRNA-based risk score for early lung Cancer detection.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43143184/",
   "source": "Clinica chimica acta; international journal of clinical chemistry",
+  "date": "2026-12-05T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "db2c1aec3263",
+  "title": "Dual-locked Cas12a biosensor for highly specific detection of DNA in ginseng products by the naked eye.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43216586/",
+  "source": "Talanta",
   "date": "2026-12-05T00:00:00+00:00",
   "summary": "",
   "category": "Science & Trials",
