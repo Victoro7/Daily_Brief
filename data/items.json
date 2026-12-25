@@ -9,6 +9,30 @@
   "category": "Science & Trials"
  },
  {
+  "id": "d40361897050",
+  "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+  "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "source": "TechCrunch",
+  "date": "2026-12-24T22:32:42+00:00",
+  "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "category": "Industry",
+  "region": "US",
+  "tier": 2,
+  "kind": "news"
+ },
+ {
+  "id": "67c8c36232d4",
+  "title": "ctDNA Global Availability Discussion and Closing Remarks",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONlI3UTVWdV8yRGlDS0R5S3d1VGtteHpwejZNOHhnZjBScktXV2dVaWdjT3pQcGFOVnRMdXM2dnF0UFhYT0JMeU1QclZwbWVZZWFvd1NwajRzU2pjY0RSR3I3am9qQ1YyVHg4SnFrYzE3azhrbmN4Vml5MVduNVFXT1ZxTEh4OTEtck0tQ1N3?oc=5",
+  "source": "OncLive",
+  "date": "2026-12-24T15:04:25+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "US",
+  "tier": 2,
+  "kind": "news"
+ },
+ {
   "id": "4867ee37f286",
   "title": "ASEP Medical Holdings Shares Move Higher, Putting Diagnostic and Antimicrobial Development in Focus",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFdmWElPS0NSYktyT2V4SU5FTnhRRS1jdVkxQXFpVVA5QXpJZEx1djAwblY5cVl2RUNNdWJTR1VLeEhFUDR6MS1mQTZEN0stZHprU204QnZnb0N5LVMtTjhESUl2Z2RGSk5ieTVpTkxjRW0zMkY0QXBITlVvU3ZjNXduaEdLNHZpRHU2ZDFhX05sdGlfbkhhSjdTRlZaTHBxSlNLSjVKUGFBWjdrYm1JNHhySTBJNW9OeENWR2x5VC1HUHpCWGNvNFJJT19vQQ?oc=5",
@@ -81,6 +105,30 @@
   "kind": "journal"
  },
  {
+  "id": "dd043f3558d3",
+  "title": "Circulating nucleic acids in Sepsis: From molecular origins to integrated host-pathogen profiling.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43240842/",
+  "source": "Clinica chimica acta; international journal of clinical chemistry",
+  "date": "2026-12-24T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "c4b8aed50b03",
+  "title": "The genetic analysis of the DMD gene using multiple technical methods: novel variants identified.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43240840/",
+  "source": "Clinica chimica acta; international journal of clinical chemistry",
+  "date": "2026-12-24T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
   "id": "e6fbb6ea6a93",
   "title": "Bristol Myers Squibb stock: FDA approves Augtyro companion test",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZUE3aUp1Qnc2QklQaVZlUDd2cU5PMVNqYWVwS2duY3ZxU3A5MlI4WkF2bElRc2Nyell4NnlpNTM3VkRseF85WlBzb3JnbXZVcEFVVmotX0hIYlNCSzFWWFYzUHRtbS0xdkl2R1VucWkyRUNXSzlNeThkYUozX0RZTGJ3ME82SkxNY1RlRVZwUU5WZ25zOHh4a1dBX3QycVM1bjk5d0syVjkyaGQ1WW9ZR1BBVVI1LVptWHZ2UjdiVXhDVzQ?oc=5",
@@ -103,6 +151,18 @@
   "region": "US",
   "tier": 2,
   "kind": "news"
+ },
+ {
+  "id": "db1dc252bdbe",
+  "title": "A CRISPR/Cas12a-based magnetic beads-fluorescent aptasensor for the ultra-sensitive detection of saxitoxin.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43240211/",
+  "source": "Talanta",
+  "date": "2026-12-23T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
  },
  {
   "id": "18c196b54b70",
@@ -309,6 +369,18 @@
   "kind": "registry"
  },
  {
+  "id": "68bfcfe2270b",
+  "title": "Highly specific one-pot CRISPR biosensor for detection of Mycoplasma pneumoniae and macrolide-resistance mutations.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43240415/",
+  "source": "Biosensors & bioelectronics",
+  "date": "2026-12-22T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
   "id": "5d4b48268ab3",
   "title": "Fragmentomics Made Strides as Clinical Biomarker in 2026, Supported by Multiomics, AI",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV08zT3Z2T0c5MDJxOEdSOUFETmlMTW1VTUxVV3FCbE9NaVhJN3J4dGRZQjBpdTdhLThFdEZwUy1pVkNMbDY2X0RYT2VSbHN5QTdTVThGWGFxQ2o3aG1jdUhkZnNwOGF3akM1NmxkSXRZNldWNEgtM0RBa2U4Mm8wbWJXN055TnpCdFBiNVpB?oc=5",
@@ -445,6 +517,18 @@
   "title": "Dual selection of Bactria DNA with loop-mediated isothermal amplification and BioFETs to enhance the specificity of S. epidermidis detection.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43222810/",
   "source": "Talanta",
+  "date": "2026-12-21T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "3d172097bd66",
+  "title": "Photoactivatable, catalytically regulated multifunctional artificial aggregates enable cancer-selective multiplexed CircRNAs imaging and chemotherapy.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43240414/",
+  "source": "Biosensors & bioelectronics",
   "date": "2026-12-21T00:00:00+00:00",
   "summary": "",
   "category": "Science & Trials",
