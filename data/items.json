@@ -9,6 +9,30 @@
   "category": "Science & Trials"
  },
  {
+  "id": "bd0a8815091e",
+  "title": "Bristol Myers Squibb stock: FDA clears Augtyro companion test",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHlPSmdoeUpSeDJQSlJPX1NYY2xmSmQxb3RweHItUmxtWkkxSHBDdWotNTYtcG5rUUlzbDgyTFpZQWZQTGxlUEs1RjR6Vlo4ZW5HQ1lRSnhaMjJ1cTh2V2sza0h4eG5tb05jaENmRXZtT0tneEJsTWlOMjhIQTI1b3FQbktOZUozZkpLY1ctMjNudDY5SFdDX2s4NElpQy13UndSVXI2TWp4WWplaEdwYXZyUEN5U3R0cjYxQWJ1OWM?oc=5",
+  "source": "AD HOC NEWS",
+  "date": "2026-12-26T10:07:25+00:00",
+  "summary": "",
+  "category": "Regulatory",
+  "region": "Europe",
+  "tier": 1,
+  "kind": "news"
+ },
+ {
+  "id": "ab74e4331004",
+  "title": "Challenges in reverse transcription-polymerase chain reaction for circulating microRNA quantification: a critical review of physical and in silico normalization strategies.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43241872/",
+  "source": "Clinica chimica acta; international journal of clinical chemistry",
+  "date": "2026-12-25T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
   "id": "d40361897050",
   "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -81,6 +105,18 @@
   "kind": "news"
  },
  {
+  "id": "e7a32c66bb19",
+  "title": "Machine learning offers modest gains in predicting colorectal cancer screening",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEROWkF3eDl0NGYxZTNCakxhYmJqVFJYVW5PZGJjeVB0LUtNYldNMG90dHlhY3FGUE9YdzM4TDhjcFhJY1Nxc1h0S09kLUllQ1JzeU1iZDhDa19ZeVRaX0tJV3NCdWdKa1F3aXhOSlRCZWZXMnF4dldtMHd4NjZHZGtTZ2RoRERTQ0pWMzJXRVQ2M3M3NEVldVJfeUQ2UV9FTjZTQjdmQWlXRHYyUFRDZm80UjdWbzRpdnp3Y0dPOWgtTFV6?oc=5",
+  "source": "News-Medical",
+  "date": "2026-12-24T04:37:00+00:00",
+  "summary": "",
+  "category": "Industry",
+  "region": "Europe",
+  "tier": 2,
+  "kind": "news"
+ },
+ {
   "id": "266711a9fc3f",
   "title": "Achieving oxidation-resistant Si-Au-Ag plasmonic nanocomposites through pulsed-laser synthesis.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43237514/",
@@ -129,6 +165,18 @@
   "kind": "journal"
  },
  {
+  "id": "df18669e556e",
+  "title": "Target miRNA as a split sgRNA Spacer activates CRISPR-Cas9 trans-cleavage for amplification-free detection.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43241705/",
+  "source": "Biosensors & bioelectronics",
+  "date": "2026-12-24T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
   "id": "e6fbb6ea6a93",
   "title": "Bristol Myers Squibb stock: FDA approves Augtyro companion test",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZUE3aUp1Qnc2QklQaVZlUDd2cU5PMVNqYWVwS2duY3ZxU3A5MlI4WkF2bElRc2Nyell4NnlpNTM3VkRseF85WlBzb3JnbXZVcEFVVmotX0hIYlNCSzFWWFYzUHRtbS0xdkl2R1VucWkyRUNXSzlNeThkYUozX0RZTGJ3ME82SkxNY1RlRVZwUU5WZ25zOHh4a1dBX3QycVM1bjk5d0syVjkyaGQ1WW9ZR1BBVVI1LVptWHZ2UjdiVXhDVzQ?oc=5",
@@ -156,6 +204,18 @@
   "id": "db1dc252bdbe",
   "title": "A CRISPR/Cas12a-based magnetic beads-fluorescent aptasensor for the ultra-sensitive detection of saxitoxin.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43240211/",
+  "source": "Talanta",
+  "date": "2026-12-23T00:00:00+00:00",
+  "summary": "",
+  "category": "Science & Trials",
+  "region": "Europe",
+  "tier": 3,
+  "kind": "journal"
+ },
+ {
+  "id": "1594ba6c7bb4",
+  "title": "An ssDNA-triggered CRISPR-Cas12a-SERS molecular lock system enables amplification-free multiplex pathogen discrimination in nasopharyngeal swabs.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43241758/",
   "source": "Talanta",
   "date": "2026-12-23T00:00:00+00:00",
   "summary": "",
